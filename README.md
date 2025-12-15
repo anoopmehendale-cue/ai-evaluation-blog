@@ -468,15 +468,25 @@ Now it's your turn.
 
 ## About the Author
 
-*[Your Name] is a [Your Title/Background] who has helped [X companies/teams] successfully evaluate and launch AI systems. Connect with them on [LinkedIn/Twitter] or explore more frameworks at [GitHub link].*
+**Anoop Mehendale** is a serial entrepreneur and AI founder with a track record of building and scaling AI companies from the ground up. He is currently the Founder & CEO of **[Guident](https://www.guident.ai)**, developing an AI-powered revenue cycle solution for medical reimbursement of dental treatment, and **[Opsflow](https://www.opsflow.sh)**, a DevOps-focused agentic AI company.
+
+Most recently, Anoop founded **Xficient**, a vertical GenAI startup targeting healthcare payer organizations. Within 5 months of launch, the company established product-market fit, secured its first customer contract, and went on to raise $4M before successfully exiting to an investor group. Prior to that, he co-founded **Mathema Analytics**, which was acquired by Moody's Analytics, and helped scale analytics startups from $3M to $100M in revenue across the US, Europe, and Asia.
+
+Anoop's approach to AI evaluation is informed by hands-on experience launching AI systems into production—from navigating the ambiguity of early GenAI technology in 2023 to building enterprise platforms that handle mission-critical healthcare workflows. He has held senior product and strategy roles at Salesforce, Optum, and Aetna, where he advised C-suite executives on AI and analytics transformations across payer and provider organizations.
+
+This framework emerged from real-world challenges: establishing product-market fit in uncertain markets, defining success metrics that align technical capabilities with business outcomes, and building evaluation systems that work when the technology itself is still evolving.
+
+Anoop holds an MBA from the Indian School of Business (joint program with Kellogg and Wharton) and a B.E. in Mechanical Engineering from Bangalore University.
+
+**Connect:** [LinkedIn](https://linkedin.com/in/anoopmehendale) | [GitHub](https://github.com/anoopmehendale-cue) | [Guident](https://www.guident.ai) | [Opsflow](https://www.opsflow.sh)
 
 ---
 
 ## Resources
 
-- **[Comprehensive Documentation](README_EVAL_FRAMEWORK.md)** - Full detailed framework with examples
-- **[Quick Reference Wiki](wiki/Home.md)** - Bite-sized pages for each framework step
-- **[GitHub Repository](https://github.com/yourusername/ai-evaluation-framework)** - Templates, checklists, and tools
+- **[Comprehensive Documentation](https://github.com/anoopmehendale-cue/ai-evaluation-framework/blob/main/README.md)** - Full detailed framework with examples
+- **[Quick Reference Wiki](https://github.com/anoopmehendale-cue/ai-evaluation-framework/wiki)** - Bite-sized pages for each framework step
+- **[GitHub Repository](https://github.com/anoopmehendale-cue/ai-evaluation-framework)** - Templates, checklists, and tools
 
 ---
 
